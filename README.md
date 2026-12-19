@@ -13,7 +13,7 @@ Passionate about software development, Python programming, data analytics, and b
 
 ## 🚀 Featured Projects
 
-### 1. [Real-Time Exercise Form Correction System](https://github.com/Gowthami255/exercise-form-correction)
+### 1.[Real-Time Exercise Form Correction System](https://github.com/Gowthami255/exercise-form-correction)
 An AI-based application that uses MediaPipe and OpenCV to analyze exercise posture and provide real-time voice feedback in English, Kannada, and Hindi.
 
 ### 2. Blog Website – Next.js
