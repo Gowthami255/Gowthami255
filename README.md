@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Gowthami H S 👋
 
-<!--
-**Gowthami255/Gowthami255** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MCA Student | Python Developer | Aspiring IT Professional
 
-Here are some ideas to get you started:
+Passionate about software development, Python programming, data analytics, and building practical applications. I enjoy learning new technologies and developing projects that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Technical Skills
+
+- **Programming:** Python, Java
+- **Database:** SQL
+- **Web Development:** HTML, CSS, Next.js
+- **Tools:** Git, GitHub, VS Code
+
+## 🚀 Featured Projects
+
+### 1. Real-Time Exercise Form Correction System
+An AI-based application that uses MediaPipe and OpenCV to analyze exercise posture and provide real-time voice feedback in English, Kannada, and Hindi.
+
+### 2. Blog Website – Next.js
+A simple blog application built using Next.js and TypeScript, featuring dynamic routing.
+
+### 3. MGNREGS Fraud Detection
+A project focused on identifying potential irregularities in MGNREGS data.
+
+### 4. Java/JDBC Applications
+Academic projects demonstrating Java programming, database connectivity, and application development.
+
+## 🎯 Career Interests
+
+- Python Development
+- Data Analytics
+- Software Development
+- IT Internships
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/Gowthami255
